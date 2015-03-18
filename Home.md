@@ -11,11 +11,3 @@ This command starts a web server at http://localhost:4200 that allows users to l
 All client-server communications are encrypted, if SSL/TLS certificates have been installed.
 
 More details are available in the [manual page](shellinaboxd_man).
-
-### Demo ###
-
-As a demonstration of the terminal emulator's capabilities, we have connected it to a minimal BASIC interpreter. This code does not require any client-server communications and runs entirely in your browser.
-
-The BASIC interpreter is a work-in-progress. Please bear with us:
-
-&lt;wiki:gadget url="http://shellinabox.googlecode.com/git/demo/demo.xml" width="720" height="500" border="1" /&gt;
