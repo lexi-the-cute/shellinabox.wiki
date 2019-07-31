@@ -209,7 +209,7 @@ The following command line parameters control the operation of the daemon:
    this is **/bin/login**, and for unprivileged users, this is **ssh localhost**. This is
    equivalent to saying **--service=/:LOGIN**, or **--service=/:SSH**, respectively.
  - **-t** | **--disable-ssl**
-   By default, **shellinaboxd** redirectes all incoming HTTP requests to their
+   By default, **shellinaboxd** redirects all incoming HTTP requests to their
    equivalent HTTPS URLs. If promoting of connections to encrypted SSL/TLS sessions
    is undesired, this behavior can be disabled.
    <p />
